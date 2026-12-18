@@ -1,13 +1,11 @@
-
 #include <stdio.h>
 
 int main() {
+
     int answer;
     int score = 0;
 
-  
-    printf("SIMPLE QUIZ GAME\n");
-    
+    printf("\n SIMPLE QUIZ GAME \n");
 
     // Question 1
     printf("\n1. What is the full form of CPU?\n");
@@ -17,7 +15,11 @@ int main() {
     printf("4. Control Processing Unit\n");
 
     printf("Enter your answer: ");
-    scanf("%d", &answer);
+
+    if (scanf("%d", &answer) != 1 || answer < 1 || answer > 4) {
+        printf("Invalid answer!\n");
+        return 1;
+    }
 
     if (answer == 1) {
         printf("Correct!\n");
@@ -35,7 +37,11 @@ int main() {
     printf("4. HTML\n");
 
     printf("Enter your answer: ");
-    scanf("%d", &answer);
+
+    if (scanf("%d", &answer) != 1 || answer < 1 || answer > 4) {
+        printf("Invalid answer!\n");
+        return 1;
+    }
 
     if (answer == 3) {
         printf("Correct!\n");
@@ -53,7 +59,11 @@ int main() {
     printf("4. 32\n");
 
     printf("Enter your answer: ");
-    scanf("%d", &answer);
+
+    if (scanf("%d", &answer) != 1 || answer < 1 || answer > 4) {
+        printf("Invalid answer!\n");
+        return 1;
+    }
 
     if (answer == 2) {
         printf("Correct!\n");
@@ -71,7 +81,11 @@ int main() {
     printf("4. ,\n");
 
     printf("Enter your answer: ");
-    scanf("%d", &answer);
+
+    if (scanf("%d", &answer) != 1 || answer < 1 || answer > 4) {
+        printf("Invalid answer!\n");
+        return 1;
+    }
 
     if (answer == 3) {
         printf("Correct!\n");
@@ -89,7 +103,11 @@ int main() {
     printf("4. display()\n");
 
     printf("Enter your answer: ");
-    scanf("%d", &answer);
+
+    if (scanf("%d", &answer) != 1 || answer < 1 || answer > 4) {
+        printf("Invalid answer!\n");
+        return 1;
+    }
 
     if (answer == 2) {
         printf("Correct!\n");
@@ -99,10 +117,8 @@ int main() {
         printf("Wrong!\n");
     }
 
-    // Final Score
-    
-    printf("RESULT\n");
-   
+    // Final Result
+    printf("\n QUIZ RESULT \n");
 
     printf("Your Score = %d / 5\n", score);
 
@@ -118,4 +134,3 @@ int main() {
 
     return 0;
 }
-
