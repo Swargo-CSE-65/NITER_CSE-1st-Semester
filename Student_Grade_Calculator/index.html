@@ -1,1 +1,129 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Grade Calculator</h1>
+            <p>Calculate your grades and CGPA easily</p>
+        </header>
+
+        <main>
+
+            <!-- GPA Calculator -->
+            <section class="calculator-card">
+                <h2>GPA Calculator</h2>
+                <p class="description">
+                    Enter your subject marks below.
+                </p>
+
+                <div class="input-group">
+                    <label for="bangla">Bangla</label>
+                    <input type="number" id="bangla"
+                           placeholder="Enter marks" min="0" max="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="chemistry">Chemistry</label>
+                    <input type="number" id="chemistry"
+                           placeholder="Enter marks" min="0" max="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="biology">Biology</label>
+                    <input type="number" id="biology"
+                           placeholder="Enter marks" min="0" max="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="math">Mathematics</label>
+                    <input type="number" id="math"
+                           placeholder="Enter marks" min="0" max="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="physics">Physics</label>
+                    <input type="number" id="physics"
+                           placeholder="Enter marks" min="0" max="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="english">English</label>
+                    <input type="number" id="english"
+                           placeholder="Enter marks" min="0" max="100">
+                </div>
+
+                <div class="input-group">
+                    <label for="ict">ICT</label>
+                    <input type="number" id="ict"
+                           placeholder="Enter marks" min="0" max="100">
+                </div>
+
+                <button type="button" id="calculateGrade">
+                    Calculate Grade
+                </button>
+
+                <div id="gradeResult" class="result">
+                    Your grade will appear here.
+                </div>
+            </section>
+
+
+            <!-- CGPA Calculator -->
+            <section class="calculator-card">
+                <h2>CGPA Calculator</h2>
+                <p class="description">
+                    Enter your semester GPA.
+                </p>
+
+                <div class="input-group">
+                    <label for="gpa1">Semester 1 GPA</label>
+                    <input type="number" id="gpa1"
+                           placeholder="Enter GPA" min="0" max="4" step="0.01">
+                </div>
+
+                <div class="input-group">
+                    <label for="gpa2">Semester 2 GPA</label>
+                    <input type="number" id="gpa2"
+                           placeholder="Enter GPA" min="0" max="4" step="0.01">
+                </div>
+
+                <div class="input-group">
+                    <label for="gpa3">Semester 3 GPA</label>
+                    <input type="number" id="gpa3"
+                           placeholder="Enter GPA" min="0" max="4" step="0.01">
+                </div>
+
+                <div class="input-group">
+                    <label for="gpa4">Semester 4 GPA</label>
+                    <input type="number" id="gpa4"
+                           placeholder="Enter GPA" min="0" max="4" step="0.01">
+                </div>
+
+                <button type="button" id="calculateCGPA">
+                    Calculate CGPA
+                </button>
+
+                <div id="cgpaResult" class="result">
+                    Your CGPA will appear here.
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Student Grade Calculator | CSE Project</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
