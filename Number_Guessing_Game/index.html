@@ -1,1 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <div class="game-card">
+
+            <h1>Number Guessing Game</h1>
+
+            <p class="subtitle">
+                Guess the secret number between 1 and 100!
+            </p>
+
+            <div class="number-box">
+                <span>?</span>
+            </div>
+
+            <p class="instruction">
+                Enter your guess below:
+            </p>
+
+            <input
+                type="number"
+                id="guessInput"
+                placeholder="Enter a number"
+                min="1"
+                max="100"
+            >
+
+            <button id="guessButton">
+                Submit Guess
+            </button>
+
+            <div class="message" id="message">
+                Good luck! Start guessing.
+            </div>
+
+            <div class="attempts">
+                Attempts: <span id="attempts">0</span>
+            </div>
+
+            <button class="restart-button" id="restartButton">
+                Restart Game
+            </button>
+
+        </div>
+
+        <footer>
+            <p>Made with ❤️ | CSE Project</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
