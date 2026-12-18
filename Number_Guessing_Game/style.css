@@ -1,1 +1,164 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.game-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #333;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.number-box {
+    width: 100px;
+    height: 100px;
+
+    background: #667eea;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 25px;
+
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.instruction {
+    color: #444;
+    margin-bottom: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+
+    border: 2px solid #ddd;
+    border-radius: 10px;
+
+    font-size: 16px;
+    text-align: center;
+
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    border-color: #667eea;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #667eea;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5265cc;
+    transform: translateY(-2px);
+}
+
+.message {
+    background: #f1f3ff;
+    color: #5265cc;
+
+    padding: 15px;
+    border-radius: 10px;
+
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.attempts {
+    color: #444;
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+.attempts span {
+    color: #667eea;
+    font-weight: bold;
+}
+
+.restart-button {
+    background: #2ecc71;
+}
+
+.restart-button:hover {
+    background: #27ae60;
+}
+
+footer {
+    color: white;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+
+    .game-card {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .number-box {
+        width: 85px;
+        height: 85px;
+        font-size: 38px;
+    }
+}
