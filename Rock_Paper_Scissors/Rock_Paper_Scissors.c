@@ -1,16 +1,15 @@
-```c
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
 
 int main() {
+
     int userChoice, computerChoice;
 
+    // Random number generation
     srand(time(NULL));
 
-  
-    printf("\n Rock Paper Scissors Game\n");
-  
+    printf("\n===== Rock Paper Scissors Game =====\n");
 
     printf("\nChoose your option:\n");
     printf("1. Rock\n");
@@ -18,13 +17,19 @@ int main() {
     printf("3. Scissors\n");
 
     printf("\nEnter your choice: ");
-    scanf("%d", &userChoice);
 
-    if (userChoice < 1 || userChoice > 3) {
-        printf("Invalid choice!\n");
-        return 0;
+    // Input validation
+    if (scanf("%d", &userChoice) != 1) {
+        printf("Invalid input! Please enter a number.\n");
+        return 1;
     }
 
+    if (userChoice < 1 || userChoice > 3) {
+        printf("Invalid choice! Please choose 1, 2, or 3.\n");
+        return 1;
+    }
+
+    // Generate computer choice
     computerChoice = rand() % 3 + 1;
 
     printf("\nYou chose: ");
@@ -59,9 +64,11 @@ int main() {
             break;
     }
 
+    // Determine the winner
     if (userChoice == computerChoice) {
         printf("\nResult: Draw!\n");
     }
+
     else if (
         (userChoice == 1 && computerChoice == 3) ||
         (userChoice == 2 && computerChoice == 1) ||
@@ -69,10 +76,10 @@ int main() {
     ) {
         printf("\nResult: You Win!\n");
     }
+
     else {
         printf("\nResult: Computer Wins!\n");
     }
 
     return 0;
 }
-
