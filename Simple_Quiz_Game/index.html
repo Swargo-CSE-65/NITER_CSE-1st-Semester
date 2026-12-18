@@ -1,1 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simple Quiz Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <header>
+            <h1>🧠 Simple Quiz Game</h1>
+            <p>Test your Computer Knowledge!</p>
+        </header>
+
+        <div class="quiz-card">
+
+            <div class="quiz-info">
+                <span>Total Questions: 5</span>
+                <span>Each Question: 1 Point</span>
+            </div>
+
+            <form id="quizForm">
+
+                <!-- Question 1 -->
+                <div class="question">
+                    <h2>1. What is the full form of CPU?</h2>
+
+                    <label>
+                        <input type="radio" name="q1" value="1">
+                        Central Processing Unit
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="2">
+                        Computer Personal Unit
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="3">
+                        Central Program Unit
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q1" value="4">
+                        Control Processing Unit
+                    </label>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question">
+                    <h2>2. Which language is used for this project?</h2>
+
+                    <label>
+                        <input type="radio" name="q2" value="1">
+                        Python
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="2">
+                        Java
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="3">
+                        C
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q2" value="4">
+                        HTML
+                    </label>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question">
+                    <h2>3. How many bits are there in 1 byte?</h2>
+
+                    <label>
+                        <input type="radio" name="q3" value="1">
+                        4
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="2">
+                        8
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="3">
+                        16
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q3" value="4">
+                        32
+                    </label>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="question">
+                    <h2>4. Which symbol is used to end a C statement?</h2>
+
+                    <label>
+                        <input type="radio" name="q4" value="1">
+                        :
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="2">
+                        .
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="3">
+                        ;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q4" value="4">
+                        ,
+                    </label>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="question">
+                    <h2>5. Which function is used to display output in C?</h2>
+
+                    <label>
+                        <input type="radio" name="q5" value="1">
+                        scanf()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="2">
+                        printf()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="3">
+                        input()
+                    </label>
+
+                    <label>
+                        <input type="radio" name="q5" value="4">
+                        display()
+                    </label>
+                </div>
+
+                <button type="button" id="submitQuiz">
+                    Submit Answers
+                </button>
+
+            </form>
+
+            <div class="result-box" id="result">
+                Your result will appear here.
+            </div>
+
+        </div>
+
+        <footer>
+            <p>Made with ❤️ | CSE Project</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
